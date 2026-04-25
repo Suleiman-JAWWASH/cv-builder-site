@@ -1,0 +1,266 @@
+/* ========================= */
+/* إعدادات عامة */
+/* ========================= */
+body {
+    font-family: 'Poppins', sans-serif; /* الخط */
+    background: linear-gradient(to right, #e3f2fd, #ffffff); /* خلفية متدرجة */
+    margin: 0;
+    padding: 0;
+}
+
+
+/* ========================= */
+/* عنوان الصفحة */
+/* ========================= */
+h1 {
+    text-align: center;
+    background: linear-gradient(to right, #2980b9, #6dd5fa);
+    color: white;
+    padding: 20px;
+    margin: 0;
+    letter-spacing: 1px;
+
+    transition: 0.3s; /* حركة ناعمة */
+}
+
+/* حركة عند المرور */
+h1:hover {
+    transform: scale(1.02);
+}
+
+
+/* ========================= */
+/* الحاوية الرئيسية */
+/* ========================= */
+.container {
+    display: flex; /* ترتيب أفقي */
+    gap: 30px;
+    padding: 40px;
+}
+
+
+/* ========================= */
+/* قسم الإدخال */
+/* ========================= */
+.form-section {
+    background-color: white;
+    width: 40%;
+    padding: 25px;
+
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    border-left: 5px solid #3498db;
+
+    transition: 0.3s;
+}
+
+/* حركة عند المرور */
+.form-section:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ========================= */
+/* قسم عرض السيرة */
+/* ========================= */
+.preview-section {
+    background-color: white;
+    width: 60%;
+    padding: 30px;
+
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    border-right: 5px solid #2ecc71;
+
+    transition: 0.3s;
+}
+
+.preview-section:hover {
+    transform: translateY(-5px);
+}
+
+
+/* ========================= */
+/* الحقول */
+/* ========================= */
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+
+    border-radius: 5px;
+    border: 1px solid #ccc;
+
+    transition: 0.3s;
+}
+
+/* عند التركيز */
+input:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 5px #3498db;
+}
+
+
+/* ========================= */
+/* رأس السيرة الذاتية */
+/* ========================= */
+.cv-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* الصورة */
+.cv-header img {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 3px solid #3498db;
+
+    transition: 0.3s;
+}
+
+/* حركة للصورة */
+.cv-header img:hover {
+    transform: scale(1.05);
+}
+
+
+/* ========================= */
+/* العناوين داخل CV */
+/* ========================= */
+.preview-section h3 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.preview-section p {
+    margin: 5px 0;
+}
+
+.preview-section h4 {
+    margin-top: 25px;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+
+/* ========================= */
+/* القوائم */
+/* ========================= */
+ul {
+    padding-left: 20px;
+}
+
+
+/* ========================= */
+/* الأزرار */
+/* ========================= */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    width: 100%;
+
+    background: linear-gradient(to right, #27ae60, #2ecc71);
+    color: white;
+
+    border: none;
+    cursor: pointer;
+
+    border-radius: 5px;
+
+    transition: 0.3s;
+}
+
+/* حركة عند المرور */
+button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+
+/* زر المسح */
+.reset-btn {
+    background: linear-gradient(to right, #e74c3c, #ff6b6b);
+}
+
+
+/* ========================= */
+/* رسائل */
+/* ========================= */
+#login-message,
+#validation-message {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+/* نجاح */
+#login-message.success {
+    color: green;
+}
+
+/* خطأ */
+#login-message.error,
+#validation-message {
+    color: red;
+}
+
+
+/* ========================= */
+/* معلومات الحساب */
+/* ========================= */
+.demo-info {
+    margin-top: 10px;
+    font-size: 14px;
+
+    background-color: #f1f1f1;
+    padding: 10px;
+
+    border-radius: 5px;
+}
+
+
+/* ========================= */
+/* Responsive (الموبايل) */
+/* ========================= */
+@media (max-width: 900px) {
+
+    .container {
+        flex-direction: column; /* يصبح عمودي */
+        padding: 20px;
+    }
+
+    .form-section,
+    .preview-section {
+        width: 100%;
+    }
+}
+
+/* موبايل صغير */
+@media (max-width: 500px) {
+
+    .cv-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cv-header img {
+        width: 100px;
+        height: 100px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
